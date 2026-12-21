@@ -3,7 +3,7 @@ conn = mysql.connector.connect(
     host="localhost",
     port=3307,
     user="root",
-    password="mysql@1506",
+    password=" ",
     database="shopsmart_db"
 )
 

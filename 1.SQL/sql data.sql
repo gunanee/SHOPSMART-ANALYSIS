@@ -79,7 +79,7 @@ SELECT * FROM orders WHERE order_id IS NULL
    OR discount IS NULL
    OR payment_mode IS NULL
    OR order_status IS NULL;
-   # relationship check
+# relationship check
    SHOW CREATE TABLE customers;
    SHOW CREATE TABLE products;
    SHOW CREATE TABLE orders;
